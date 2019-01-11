@@ -1,1 +1,1 @@
-Welcome to the new1 wiki!
+# Welcome to the new1 wiki!
